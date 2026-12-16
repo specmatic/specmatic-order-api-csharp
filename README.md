@@ -1,33 +1,24 @@
-# Specmatic Sample Client Application
+# .NET Order API
 
-* [Specmatic Website](https://specmatic.io)
-* [Specmatic Documentation](https://docs.specmatic.io)
+An ASP.NET Core service that manages products and orders for a small ecommerce application. Its API is described by [specs/api_order_v3.yaml](specs/api_order_v3.yaml).
 
-![HTML client talks to client API which talks to backend api](specmatic-sample-architecture.svg)
+![Website UI calls the BFF, which calls this API](architecture.svg)
 
-BFF = Backend For Frontend, the API invoked by the HTTP calls in the client HTML page (Website UI).
+## Run
 
-This project contains the product API, which is used by a small ecommerce client application.
+Requires the .NET 9 SDK.
 
-Here is the [contract](https://github.com/specmatic/specmatic-order-contracts/blob/main/io/specmatic/examples/store/openapi/api_order_v3.yaml) governing the interaction of the client with the product API.
+```shell
+cd order-api-csharp
+dotnet run
+```
 
-The architecture diagram was created using the amazing free online SVG editor at [Vectr](https://vectr.com).
+The service listens on port 8090.
 
-## Tech
-1. .NET core
-2. Specmatic
-3. Docker Desktop
+## Test
 
-### Prerequisites
+From the repository root, run:
 
-1. Dotnet SDK
-2. Docker Desktop
-
-### How to run the application?
-
-1. CD into the project directory : `cd specmatic-order-api-csharp`
-2. Build the project using : `dotnet build`
-3. Run the application using : `dotnet run`
-
-### How to test the application?
-1. Using `dotnet test`
+```shell
+dotnet test
+```
