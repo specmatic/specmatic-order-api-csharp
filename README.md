@@ -17,7 +17,7 @@ The service listens on port 8090.
 
 ## Test
 
-From the repository root, run:
+The tests start the service in a container, so Docker must be running. From the repository root, run:
 
 ```shell
 dotnet test
